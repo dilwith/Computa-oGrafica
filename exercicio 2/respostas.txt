@@ -1,0 +1,13 @@
+Problema 1.2
+
+A) Componentes RGB em monitor monocromatico:
+Cada canal exibe como nivel de cinza apenas a intensidade daquela cor primaria.
+  R brilhante: vermelho, amarelo, magenta, branco | R escuro: preto, verde, ciano, azul
+  G brilhante: amarelo, verde, ciano, branco      | G escuro: preto, vermelho, azul, magenta
+  B brilhante: ciano, azul, magenta, branco       | B escuro: preto, vermelho, amarelo, verde
+
+B) Componentes HSI em monitor monocromatico:
+  H (Matiz): angulo da cor no circulo cromatico. Cada barra tem um nivel de cinza diferente.
+  S (Saturacao): cores puras = branco (S=1). Preto e branco = preto (S=0).
+  I (Intensidade): I = (R+G+B)/3.
+    Branco: 255 | Amarelo/Ciano/Magenta: 170 | Vermelho/Verde/Azul: 85 | Preto: 0

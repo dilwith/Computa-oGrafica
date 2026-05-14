@@ -1,0 +1,10 @@
+Problema 2.2
+
+A) Pseudo-coloracao por fatiamento de intensidade:
+Pixels com nivel de cinza dentro do intervalo sao substituidos pela cor RGB especificada.
+Pixels fora do intervalo mantem o cinza original (R=G=B=valor).
+
+B) Rio de Washington em amarelo:
+O rio e a regiao mais escura da imagem. Intervalo: [0, 45] | Cor: amarelo (255, 255, 0).
+Ajustar o intervalo com base no histograma se o resultado nao ficar bom.
+[Adicionar print: resultado_rio_amarelo.png]

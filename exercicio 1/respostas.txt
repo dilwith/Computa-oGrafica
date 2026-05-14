@@ -1,0 +1,8 @@
+Problema 1.1
+
+A) Quantos tons de cinza existem em RGB 8-bit?
+256 tons (de 0 a 255). Um tom de cinza ocorre quando R = G = B, e cada canal tem 2^8 = 256 niveis.
+
+B) Que cor aparece na posicao N/2?
+R = 0.5, G = 1.0, B = 0.5 -> verde claro (128, 255, 128 em 8-bit).
+G esta no pico do triangulo, R na metade da descida linear, B constante em 0.5.
